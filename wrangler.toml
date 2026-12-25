@@ -3,9 +3,13 @@ main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
-#[[kv_namespaces]]
-#binding = "KV"
-#id = ""
+[[kv_namespaces]]
+binding = "KV"
+id = "5c23d1f6c79646c58823f78f0889cecb"
+
+[observability]
+enabled = true
+
 
 
 
